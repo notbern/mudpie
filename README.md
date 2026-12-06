@@ -8,6 +8,13 @@ This implementation is generated using LLMs based on [RFC-MUDP-0002](RFC.md).
 
 ---
 
+## Usage
+
+* Firefox Plugin can be installed from https://addons.mozilla.org/de/firefox/addon/mudpie-mastodon-url-discussion/ (recommended) or https://github.com/notbern/mudpie/releases
+* Chrome/Chromium/Edge/... Extension can be installed from https://github.com/notbern/mudpie/releases
+
+---
+
 ## Directory Structure
 
 The project is structured as a modular monorepo so that extensions for other browsers (Firefox, Chrome, Edge, Safari), bookmarklets, and external clients share the same protocol core.
