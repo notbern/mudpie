@@ -36,6 +36,19 @@ test('Package Build - Generates valid Firefox and Chrome extension packages', ()
   assert.ok(verifyPackage(versionedFirefoxXpi), 'versioned Firefox xpi must pass package verification');
   assert.ok(verifyPackage(versionedFirefoxZip), 'versioned Firefox zip must pass package verification');
   assert.ok(verifyPackage(versionedChromeZip), 'versioned Chrome zip must pass package verification');
+
+  // Verify screenshots are generated
+  const screenshotsDir = path.join(ROOT_DIR, 'docs', 'screenshots');
+  const popupDiscussions = path.join(screenshotsDir, 'popup-discussions.png');
+  const popupCompose = path.join(screenshotsDir, 'popup-compose.png');
+  const optionsSettings = path.join(screenshotsDir, 'options-settings.png');
+
+  assert.ok(fs.existsSync(popupDiscussions), 'popup-discussions.png screenshot must exist');
+  assert.ok(fs.existsSync(popupCompose), 'popup-compose.png screenshot must exist');
+  assert.ok(fs.existsSync(optionsSettings), 'options-settings.png screenshot must exist');
+  assert.ok(fs.statSync(popupDiscussions).size > 1000, 'popup-discussions.png must be non-empty');
+  assert.ok(fs.statSync(popupCompose).size > 1000, 'popup-compose.png must be non-empty');
+  assert.ok(fs.statSync(optionsSettings).size > 1000, 'options-settings.png must be non-empty');
 });
 
 test('Package Verification - Rejects corrupted or invalid packages', () => {

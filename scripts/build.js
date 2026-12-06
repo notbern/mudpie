@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { generateScreenshots } from './generate-screenshots.js';
 
 const ROOT_DIR = process.cwd();
 const PACKAGES_DIR = path.join(ROOT_DIR, 'packages');
@@ -572,9 +573,12 @@ export function buildAll(options = {}) {
   buildFirefoxExtension({ rootDir, version, distDir: DIST_DIR });
   buildChromeExtension({ rootDir, version, distDir: DIST_DIR });
   buildBookmarklets();
+  if (options.screenshots !== false) {
+    generateScreenshots({ rootDir, version });
+  }
 }
 
-export { buildFirefoxExtension, buildChromeExtension, buildBookmarklets };
+export { buildFirefoxExtension, buildChromeExtension, buildBookmarklets, generateScreenshots };
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   try {
