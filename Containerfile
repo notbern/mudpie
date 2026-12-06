@@ -1,5 +1,8 @@
 FROM node:18-alpine
 
+# Install Chromium and fonts for headless screenshot generation
+RUN apk add --no-cache chromium font-noto font-noto-emoji freetype harfbuzz nss
+
 WORKDIR /app
 
 # Copy package definitions and project sources

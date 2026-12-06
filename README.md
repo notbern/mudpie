@@ -8,6 +8,25 @@ This implementation is generated using LLMs based on [RFC-MUDP-0002](RFC.md).
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/popup-discussions.png" alt="Discussion View" width="380" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="docs/screenshots/popup-compose.png" alt="Comment View" width="380" />
+</p>
+<p align="center">
+  <em>Discussion View &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Comment View</em>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/options-settings.png" alt="Settings" width="600" />
+  <br />
+  <em>Settings</em>
+</p>
+
+---
+
 ## Usage
 
 * Firefox Plugin can be installed from https://addons.mozilla.org/de/firefox/addon/mudpie-mastodon-url-discussion/ (recommended) or https://github.com/notbern/mudpie/releases
@@ -60,7 +79,11 @@ mudpie/
 │
 ├── scripts/
 │   ├── build.js                 # Packaging & distribution build script
-│   └── generate-icons.js        # Raster icon generator
+│   ├── generate-icons.js        # Raster icon generator
+│   └── generate-screenshots.js  # Extension screenshot generator
+│
+├── docs/
+│   └── screenshots/             # Extension UI screenshots
 │
 ├── dist/                        # Packaged release archives (.zip / .xpi)
 ├── RFC.md                       # RFC-MUDP-0002 Specification
