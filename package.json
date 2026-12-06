@@ -1,6 +1,6 @@
 {
   "name": "mudpie",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "Mastodon URL Discussion Protocol (MUDP) - Firefox Extension, Browser Extensions, and Bookmarklets",
   "main": "packages/core/src/index.js",
   "type": "module",
